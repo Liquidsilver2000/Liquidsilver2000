@@ -13,11 +13,23 @@
 <img align="right" height="250" width="350" alt="Data Science GIF" src="https://user-images.githubusercontent.com/115187902/230700872-d5f44b85-56c7-4e27-80a4-6e2db901e60c.gif"/>
 
 <p align="justify">
-I am a Data Scientist based in Oviedo, FL, focused on building practical analytics, automation, reporting, and machine learning solutions that turn complex data into clear business value. My work spans SQL Server, Python, Power BI, ETL pipelines, predictive modeling, process automation, and modern data storytelling. I enjoy combining financial services domain experience with technical execution to create tools, dashboards, and intelligent workflows that help teams make faster, better decisions.
+I am a Data Scientist based in Oviedo, FL, focused on building 
+practical analytics, automation, reporting, and machine learning
+solutions that turn complex data into clear business value. 
+My work spans SQL Server, Python, Power BI,ETL pipelines, 
+predictive modeling, process automation, and modern data 
+storytelling. I enjoy combining financial services domain 
+experience with technical execution to create tools, 
+dashboards, and intelligent workflows that help teams 
+make faster, better decisions.
 </p>
 
 <p align="justify">
-Outside of data science, I enjoy flying cross-country during the weekends, which gives me a unique appreciation for precision, planning, navigation, and continuous improvement — the same mindset I bring into analytics and engineering work.
+Outside of data science, I enjoy flying cross-country 
+during the weekends, which gives me a unique appreciation 
+for precision, planning, navigation, and continuous 
+improvement — the same mindset I bring into analytics 
+and engineering work.
 </p>
 
 <br clear="right"/>
@@ -41,13 +53,13 @@ Outside of data science, I enjoy flying cross-country during the weekends, which
 <p align="center">
 <a href="https://liquidsilver2000.github.io/MyEvolution/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
-</a>&nbsp;
+</a> 
 <a href="https://liquidsilver2000.github.io/ResumePage/" target="_blank">
 <img src="https://img.shields.io/badge/Resume-2962FF?style=for-the-badge&logo=readme&logoColor=white" alt="Resume"/>
-</a>&nbsp;
+</a> 
 <a href="https://github.com/Liquidsilver2000?tab=repositories" target="_blank">
 <img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
-</a>&nbsp;
+</a> 
 <a href="https://www.linkedin.com/in/sitalkumar-nayee/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
@@ -89,13 +101,13 @@ Power BI<br/>Dashboards<br/>Data Storytelling<br/>KPI Reporting<br/>Financial An
 <p align="center">
 <a href="https://www.linkedin.com/in/sitalkumar-nayee/" target="_blank">
 <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>&nbsp;
+</a> 
 <a href="mailto:Liquidsilver2000@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>&nbsp;
+</a> 
 <a href="https://github.com/Liquidsilver2000" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>&nbsp;
+</a> 
 <a href="https://liquidsilver2000.github.io/MyEvolution/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
